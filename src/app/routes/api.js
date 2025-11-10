@@ -13,5 +13,8 @@ router.use('/sala', salaRoutes);
 const recursoRoutes = require('./recurso');
 router.use('/recurso', recursoRoutes);
 
+const reservaRoutes = require('./reserva');
+router.use('/reserva', reservaRoutes);
+
 
 module.exports = router;
